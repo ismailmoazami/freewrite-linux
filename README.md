@@ -10,5 +10,6 @@ all local. free. enjoy.
 
 ## run
 
+- Clone the repo
 - `python3 -m pip install -e .`
 - `freewrite-linux`
