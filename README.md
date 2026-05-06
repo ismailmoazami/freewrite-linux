@@ -2,7 +2,7 @@
 
 inspired by Farza's repo: https://github.com/farzaa/freewrite
 
-a simple, open-source linux app to freewrite.
+a simple,open-source linux app to freewrite.
 
 built with python + pyqt6.
 
